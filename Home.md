@@ -4,4 +4,4 @@ In case of error:
 original_backend = f.attrs['backend'].decode('utf8')
 AttributeError: 'str' object has no attribute 'decode'
 
-Remove .decode('utf8') in this lines everything works fine.
+Remove .decode('utf8') in this lines.
